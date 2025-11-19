@@ -1,0 +1,21 @@
+<div class="auth-container">
+    <div class="form-card auth-form">
+        <h2>📝 Crear una Cuenta</h2>
+
+        <p class="message-placeholder"></p>
+
+        <form method="POST" action="register.php">
+            <label for="register-email">Usuario/Email:</label>
+            <input type="email" id="register-email" name="register-email" required>
+
+            <label for="register-password">Contraseña:</label>
+            <input type="password" id="register-password" name="register-password" required>
+
+            <label for="confirm-password">Confirmar Contraseña:</label>
+            <input type="password" id="confirm-password" name="confirm-password" required>
+
+            <button type="submit">Registrarse</button>
+            <p class="auth-switch">¿Ya tienes cuenta? <a href="login.php">Inicia Sesión</a></p>
+        </form>
+    </div>
+</div>

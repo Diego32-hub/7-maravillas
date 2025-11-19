@@ -1,0 +1,59 @@
+/* (MANTENER TODOS LOS ESTILOS ANTERIORES) */
+/* ... (Mantén todos los estilos definidos previamente para header, nav, cards, table, etc.) ... */
+
+/* ESTILOS ESPECÍFICOS PARA AUTENTICACIÓN */
+
+.auth-body {
+    background-color: #34495e; /* Fondo oscuro para páginas de login/registro */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.auth-container {
+    width: 90%;
+    max-width: 450px;
+}
+
+.auth-form h2 {
+    text-align: center;
+    color: #e67e22;
+    border-bottom: none;
+    margin-bottom: 20px;
+}
+
+/* Reutilizamos el estilo .form-card, pero le quitamos el ancho fijo del anterior */
+.form-card {
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+    width: 100%; /* Ajuste para ser responsive dentro del contenedor */
+}
+
+.auth-switch {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+
+/* ESTILOS PARA LA PÁGINA PRINCIPAL RESTRICTIVA */
+.alert-message {
+    text-align: center;
+    color: #e74c3c;
+    margin-top: 50px;
+    font-size: 2.5em;
+    border-bottom: none;
+}
+.alert-message-text {
+    text-align: center;
+    font-size: 1.2em;
+    padding: 20px;
+}
+.alert-message-text a {
+    color: #3498db;
+    font-weight: bold;
+    text-decoration: none;
+}
